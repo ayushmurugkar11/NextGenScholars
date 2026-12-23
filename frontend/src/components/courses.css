@@ -1,0 +1,15 @@
+.curriculum-cover{height:155px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#cbdab6}
+.curriculum-cover.peach{background:#efc7ad}.curriculum-cover.gold{background:#f1d28d}.curriculum-cover.lavender{background:#d9cde9}.curriculum-cover.blue{background:#c5dce0}
+.curriculum-cover:before,.curriculum-cover:after{content:"";position:absolute;width:180px;height:180px;border:1px solid #183d3530;border-radius:50%;right:-75px;top:-95px}
+.curriculum-cover:after{width:125px;height:125px;right:-48px;top:-68px}
+.cover-number,.cover-label{position:absolute;font-size:10px;font-weight:700;letter-spacing:1.5px}.cover-number{top:14px;left:16px}.cover-label{bottom:12px;right:15px}
+.cover-book{position:relative;display:grid;place-items:center;width:69px;height:94px;border:2px solid var(--ink);border-radius:5px 9px 9px 5px;background:#f8f0d9;transform:rotate(-12deg);box-shadow:5px 5px 0 #183d3530}
+.cover-book i{position:absolute;left:8px;top:0;bottom:0;border-left:2px solid var(--ink)}.cover-book b{font-size:28px;color:#62815e}.peach .cover-book,.lavender .cover-book{transform:rotate(10deg)}
+.curriculum-card .card-body p{min-height:48px}.curriculum-card .card-link{background:none;border:0;border-bottom:1px solid #839682;color:var(--ink);padding:0 0 3px;cursor:pointer;align-items:center}
+.material-library{margin-top:32px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,4vw,40px);scroll-margin-top:95px}
+.library-heading{display:flex;justify-content:space-between;gap:15px;align-items:start}.library-heading h3,.sample-note h4{font-family:var(--serif);font-size:clamp(25px,3vw,36px);letter-spacing:-.04em;margin:6px 0}
+.close-library{background:transparent;border:1px solid var(--line);color:var(--ink);padding:8px 14px;border-radius:30px;cursor:pointer}
+.library-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:22px 0}
+.library-filters select{font:inherit;padding:12px;border:1px solid #c4cdbb;border-radius:10px;background:#fffdf5;color:var(--ink);width:100%}
+.sample-note{padding:20px;background:#eef0df;border-radius:13px}.sample-note ul{padding-left:22px;line-height:1.6;color:var(--muted)}.sample-note p{margin:12px 0}.library-disclaimer{font-size:13px;margin-top:12px}
+@media(max-width:500px){.library-filters{grid-template-columns:1fr}}

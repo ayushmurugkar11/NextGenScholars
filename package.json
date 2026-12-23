@@ -1,0 +1,12 @@
+{
+  "name": "nextgen-scholars-academy",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run dev --workspace frontend",
+    "build": "npm run build --workspace frontend",
+    "build:pages": "npm run build --workspace frontend -- --outDir ../docs --emptyOutDir",
+    "preview": "npm run preview --workspace frontend"
+  },
+  "workspaces": ["frontend"]
+}
