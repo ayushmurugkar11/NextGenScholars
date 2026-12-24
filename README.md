@@ -23,7 +23,9 @@ In the repository's **Settings → Pages**, choose **Deploy from a branch**, sel
 
 See [GitHub Pages publishing sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) and [custom domains](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
 
-For a Git-connected Cloudflare Pages project, use the project name `nextgen-scholars-academy`, leave the root directory at the repository root, set the build command to `npm run build`, and set the output directory to `frontend/dist`. Add `VITE_WHATSAPP_NUMBER` to the Pages build environment before deploying. This value is included in the public website.
+The live Cloudflare Pages site is [nextgenscholars.pages.dev](https://nextgenscholars.pages.dev/). It is connected to the `main` branch of `ayushmurugkar11/NextGenScholars` and publishes the checked-in static files from `docs/`.
+
+After editing the React source, run `npm run build:pages` to regenerate `docs/`. Cloudflare Pages will then deploy the pushed changes automatically.
 
 After a successful deployment, add your domain under the project's **Custom domains** settings and follow Cloudflare's domain setup prompts. A custom domain must be supplied and managed by its owner.
 
@@ -32,3 +34,4 @@ Cloudflare documentation covers [build settings](https://developers.cloudflare.c
 ## Editing
 
 Edit `frontend/src/data/catalog.js` for curricula, sample notes, and benefits. Page sections live in `frontend/src/components/`, and shared styles live in `frontend/src/style.css`.
+
